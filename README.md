@@ -30,8 +30,8 @@ M1 版本：能读取真实数据、自动刷新、断网显示缓存，并提�
 
 ## 安装
 
-1. 解压 `OpenCodeGoBar-0.1.0.zip`
-2. 把 `OpenCodeGoBar.app` 拖到 `/Applications`
+1. 从 [Releases](https://github.com/Figggggggg/opencode-go-bar/releases/latest) 下载 `OpenCodeGoBar-0.1.0.zip`，或按下方“从源码构建”自行打包
+2. 解压后把 `OpenCodeGoBar.app` 拖到 `/Applications`
 3. 首次打开时，如果系统提示“无法验证开发者”，右键点击 App → **打开**，再确认一次
    - 如果仍被拦截，可在终端执行：
      ```bash
